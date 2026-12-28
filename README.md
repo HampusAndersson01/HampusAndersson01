@@ -1,164 +1,58 @@
-<h1 align="center">Hi, I'm Hampus Andersson 👋</h1>
+# Hampus Andersson
 
-<p align="center">
-  <strong>Software Developer · Full-Stack · Backend · Systems</strong>
-</p>
+**Software developer | Backend, full-stack & automation**
 
-<p align="center">
-  I build software that solves real problems, including web applications, APIs, internal tools, automation and hardware/software projects.
-</p>
+I build software around real workflows, from APIs and data models to user interfaces, integrations and deployment. I'm a trained .NET system developer, have spent around ten years programming across personal projects and education, and have practical experience from Volvo Powertrain and my own business, HA Webbyrå.
 
-<p align="center">
-  <strong>🟢 Open to software developer opportunities</strong><br>
-  Full-stack · Backend · Integrations · Internal tools · Software engineering
-</p>
+**Open to software development roles in Sweden and remotely.** I'm especially interested in backend and full-stack development, internal systems, integrations and automation.
 
-<p align="center">
-  <a href="https://hampusandersson.dev">Portfolio</a> ·
-  <a href="https://linkedin.com/in/hampus-a-0957b9140">LinkedIn</a> ·
-  <a href="mailto:hampusandersson.dev@gmail.com">Email</a>
-</p>
+[Portfolio](https://hampusandersson.dev) · [LinkedIn](https://www.linkedin.com/in/hampus-a-0957b9140) · [Email](mailto:hampusandersson.dev@gmail.com)
 
----
+## Selected work
 
-## 🔨 Currently Building
+### Köksklart — software for everyday operations
 
-### 🍽️ Köksklart
+A system for schools and kitchens to coordinate weekly meal orders, portion counts and dietary requirements. I developed it around a real operational need, and it has been used in a real school setting while I continue developing the product.
 
-**Next.js · TypeScript · MySQL · Multi-tenant**
+**React · TypeScript · Cloudflare Workers**  
+[Product preview](https://preview.koksklart.se/)
 
-Köksklart is a meal ordering system for schools and preschools. It is designed to replace paper-based ordering and give departments, kitchens and administrators one clear workflow.
+### HA Webbyrå & Hemsidedoktorn — building for businesses
 
-The system handles weekly ordering, special diets, department administration, kitchen overviews and multiple sites.
+I run HA Webbyrå, where I deliver websites and digital solutions for Swedish businesses. Hemsidedoktorn is a website diagnostic tool I built to turn technical analysis into an actionable report covering performance, accessibility and SEO.
 
-Köksklart is currently being tested in a real preschool environment while I continue developing the product.
+**React · TypeScript · APIs · Cloudflare**  
+[Try Hemsidedoktorn](https://hawebbyra.se/hemsidedoktorn) · [HA Webbyrå case study](https://hampusandersson.dev/projects/ha-webbyra)
 
-🔗 [Try the Köksklart demo](https://demo.koksklart.se/)
+### Volvo Trucks — Parameter Management System
 
----
+For my .NET programme's thesis project, I built a web application for managing and searching technical parameter data across rig families. The project involved more than 8,000 records, a REST API, relational data and frontend filtering with a focus on performance.
 
-## 🚀 What I Build
+**React · Node.js · TypeScript · MySQL**  
+[Thesis project case study](https://hampusandersson.dev/projects/parameter-management-system)
 
-I like taking an idea or problem and turning it into a working product. That can involve designing the system, building the backend and frontend, working with databases and APIs, deploying it and improving it based on how it is actually used.
+## Explore my code
 
-Alongside my full-stack studies, I run **HA Webbyrå**, where I build websites and digital tools for businesses. I also spend a lot of my time building my own software, experimenting with new technologies and working on engineering projects.
+| Project | What it demonstrates |
+| --- | --- |
+| [DIY Golf Ball Plotter](https://github.com/HampusAndersson01/DIY-Golf-Ball-Plotter) | A working rotary CNC prototype combining curved-surface toolpath generation, Python/Flask, React, Arduino and custom 3D-printed mechanics. |
+| [Dialogist](https://github.com/HampusAndersson01/Dialogist) | Self-hosted speech transcription and speaker diarization with a FastAPI backend, React interface, job queue and GPU acceleration. |
+| [GolfPad Rounds Analytics](https://github.com/HampusAndersson01/golfpad-rounds-analytics) | A local-first TypeScript data pipeline and dashboard combining round exports, historical handicap context and Stableford analysis. |
+| [Sounder Companion](https://github.com/HampusAndersson01/sounder-companion) | A focused mobile-first QR companion with browser-local decoding, language selection and a lightweight self-hosted Node.js runtime. [Live demo](https://sounder.nmless.xyz/) |
 
-I’m particularly interested in:
+## Background
 
-* Backend and full-stack development
-* APIs, integrations and data-heavy applications
-* Internal tools and workflow automation
-* System design and architecture
-* DevOps, Linux and self-hosted infrastructure
-* Products that solve an actual problem
+- **Founder & Developer, HA Webbyrå (2025–present):** requirements, implementation, deployment, customer communication and ongoing maintenance.
+- **Software Development Intern, Volvo Powertrain:** approximately 28 weeks of work-based learning in an established development team, primarily with C# and .NET.
+- **System Developer .NET, YH Borås:** completed vocational higher education in software development.
+- **Fullstack Developer, Medieinstitutet (ongoing):** further studies in web applications, APIs, databases, DevOps and integrations.
 
----
+## Technologies I work with
 
-## ⭐ Featured Projects
-
-### ⚙️ DIY Golf Ball Plotter
-
-**Python · Arduino · GRBL · CAD · 3D Printing**
-
-A custom rotary CNC machine I designed and built to draw graphics onto golf balls.
-
-The project combines mechanical design, electronics, motion control, G-code generation, 3D-printed hardware and custom software.
-
-🔗 [View project](https://github.com/HampusAndersson01/DIY-Golf-Ball-Plotter)
+- **Backend and data:** C#, .NET, Node.js, Python, PHP, REST APIs, MySQL, PostgreSQL, SQLite
+- **Web:** TypeScript, JavaScript, React, Next.js, HTML, CSS
+- **Delivery and automation:** Linux, Docker, GitHub Actions, Cloudflare, Coolify, n8n
 
 ---
 
-### 🏭 Parameter Database
-
-**React · TypeScript · REST API · Database**
-
-My thesis project developed together with **Volvo Trucks / Powertrain Engineering**.
-
-I built a system for managing technical parameters across multiple rig families, including both a frontend and a REST-based backend.
-
-🔗 [View repository](https://github.com/HampusAndersson01/Parameter-Database)
-
----
-
-### 🌐 HA Webbyrå
-
-**TypeScript · React · Next.js · APIs · Cloud infrastructure**
-
-My own web and software business where I work directly with companies to build websites and digital solutions.
-
-Running HA Webbyrå has given me experience with much more than implementation. I work with requirements, customer communication, development, deployment, infrastructure, maintenance and taking responsibility for the complete delivery.
-
-🔗 [hawebbyra.se](https://hawebbyra.se)
-
----
-
-## 💼 Experience
-
-### Founder & Developer, HA Webbyrå
-
-**2025 to Present**
-
-Building websites and digital solutions for Swedish businesses.
-
-I handle the complete delivery process, including requirements, development, deployment, infrastructure, customer communication and ongoing improvements.
-
-### Software Development Intern, Volvo Powertrain
-
-**Volvo Trucks · Gothenburg**
-
-Completed approximately 28 weeks of LIA within Powertrain Engineering.
-
-Worked with software development in a professional engineering environment, primarily using **C# and .NET**, as part of an established development team.
-
----
-
-## 🎓 Education
-
-### Medieinstitutet, Fullstack Developer
-
-**2025 to 2027**
-
-Currently studying full-stack software development with frontend, backend, databases, APIs, agile development and team-based software projects.
-
-### Systemutvecklare .NET, YH Borås
-
-Previous studies focused on **C#, .NET and software development**.
-
-The programme included my internship at Volvo Powertrain and the Parameter Database thesis project.
-
-School assignments and exercises from my current programme are kept separately from my main GitHub profile:
-
-🔗 [Hampus-FSU25D](https://github.com/orgs/Hampus-FSU25D/repositories)
-
----
-
-## 🧰 Tech
-
-**Languages**
-TypeScript · JavaScript · C# · Python · PHP · SQL
-
-**Frontend**
-React · Next.js · HTML · CSS · Tailwind CSS
-
-**Backend**
-Node.js · .NET · REST APIs · Express · Fastify
-
-**Databases & Data**
-MySQL · PostgreSQL · Firebase · Supabase
-
-**Infrastructure & Tools**
-Docker · Linux · Git · GitHub · GitHub Actions · Cloudflare · Vercel · Coolify · Postman
-
----
-
-## 📫 Let's Talk
-
-I’m currently **open to software developer opportunities**.
-
-I’m especially interested in roles involving full-stack development, backend systems, integrations, internal tools and product development.
-
-If you found my GitHub through one of my projects and want to know more about how it was built, feel free to reach out.
-
-🌐 [hampusandersson.dev](https://hampusandersson.dev)
-💼 [LinkedIn](https://linkedin.com/in/hampus-a-0957b9140)
-✉️ [hampusandersson.dev@gmail.com](mailto:hampusandersson.dev@gmail.com)
+For more project context and case studies, visit [hampusandersson.dev](https://hampusandersson.dev). If you're hiring for a role where software solves practical problems, I'd be happy to discuss how I could contribute.
