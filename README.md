@@ -12,10 +12,9 @@ I build software around real workflows, from APIs and data models to user interf
 
 ### Köksklart — software for everyday operations
 
-A system for schools and kitchens to coordinate weekly meal orders, portion counts and dietary requirements. I developed it around a real operational need, and it has been used in a real school setting while I continue developing the product.
+A system for schools and kitchens to coordinate weekly meal orders, portion counts and dietary requirements. I developed this workflow around a real operational need, and it has been used in a real school setting.
 
-**React · TypeScript · Cloudflare Workers**  
-[Product preview](https://preview.koksklart.se/)
+**React · TypeScript · Cloudflare Workers**
 
 ### HA Webbyrå & Hemsidedoktorn — building for businesses
 
@@ -35,7 +34,6 @@ For my .NET programme's thesis project, I built a web application for managing a
 
 | Project | What it demonstrates |
 | --- | --- |
-| [DIY Golf Ball Plotter](https://github.com/HampusAndersson01/DIY-Golf-Ball-Plotter) | A working rotary CNC prototype combining curved-surface toolpath generation, Python/Flask, React, Arduino and custom 3D-printed mechanics. |
 | [Dialogist](https://github.com/HampusAndersson01/Dialogist) | Self-hosted speech transcription and speaker diarization with a FastAPI backend, React interface, job queue and GPU acceleration. |
 | [GolfPad Rounds Analytics](https://github.com/HampusAndersson01/golfpad-rounds-analytics) | A local-first TypeScript data pipeline and dashboard combining round exports, historical handicap context and Stableford analysis. |
 | [Sounder Companion](https://github.com/HampusAndersson01/sounder-companion) | A focused mobile-first QR companion with browser-local decoding, language selection and a lightweight self-hosted Node.js runtime. [Live demo](https://sounder.nmless.xyz/) |
