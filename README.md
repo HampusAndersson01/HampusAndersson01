@@ -15,7 +15,7 @@ I build software around real workflows, from APIs and data models to user interf
 Ytra is a TypeScript library that generates customizable building exteriors and procedural PBR materials directly from JSON in Three.js. It runs in the browser without a rendering server, and I built an interactive playground for exploring blueprints, geometry and material generation. The library is open source and available on npm.
 
 **TypeScript · Three.js · Procedural geometry · PBR materials · npm**  
-[GitHub](https://github.com/HampusAndersson01/ytra) · [Live playground](https://ytra.nmless.xyz/) · [npm package (v0.1.0)](https://www.npmjs.com/package/@hampusandersson01/ytra)
+[GitHub](https://github.com/HampusAndersson01/ytra) · [Live playground](https://ytra.nmless.xyz/) · [npm package](https://www.npmjs.com/package/@hampusandersson01/ytra)
 
 ### Köksklart — software for everyday operations
 
