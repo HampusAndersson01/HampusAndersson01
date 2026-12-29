@@ -6,9 +6,16 @@ I build software around real workflows, from APIs and data models to user interf
 
 **Open to software development roles in Sweden and remotely.** I'm especially interested in backend and full-stack development, internal systems, integrations and automation.
 
-[Portfolio](https://hampusandersson.dev) · [LinkedIn](https://www.linkedin.com/in/hampus-a-0957b9140) · [Email](mailto:hampusandersson.dev@gmail.com)
+[Portfolio](https://hampusandersson.dev) · [LinkedIn](https://www.linkedin.com/in/hampusandersson01/) · [Email](mailto:hampusandersson.dev@gmail.com)
 
 ## Selected work
+
+### Ytra — procedural 3D building generation
+
+Ytra is a TypeScript library that generates customizable building exteriors and procedural PBR materials directly from JSON in Three.js. It runs in the browser without a rendering server, and I built an interactive playground for exploring blueprints, geometry and material generation. The library is open source and available on npm.
+
+**TypeScript · Three.js · Procedural geometry · PBR materials · npm**  
+[GitHub](https://github.com/HampusAndersson01/ytra) · [Live playground](https://ytra.nmless.xyz/) · [npm package (v0.1.0)](https://www.npmjs.com/package/@hampusandersson01/ytra)
 
 ### Köksklart — software for everyday operations
 
@@ -30,7 +37,7 @@ For my .NET programme's thesis project, I built a web application for managing a
 **React · Node.js · TypeScript · MySQL**  
 [Thesis project case study](https://hampusandersson.dev/projects/parameter-management-system)
 
-## Explore my code
+## More public code
 
 | Project | What it demonstrates |
 | --- | --- |
